@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Programacion NET\\TJ N2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0485A6BE-A33C-4F0E-96EE-219A2969E156}|N_1\\N_1.csproj|C:\\Programacion NET\\TJ N2\\n_1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0485A6BE-A33C-4F0E-96EE-219A2969E156}|N_1\\N_1.csproj|solutionrelative:n_1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBE63735-989B-4DA7-A5B1-FE6F6BB70877}|N_5\\N_5.csproj|c:\\programacion net\\tj n2\\n_5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBE63735-989B-4DA7-A5B1-FE6F6BB70877}|N_5\\N_5.csproj|solutionrelative:n_5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6A0995F-AE30-4127-9681-E375BABDCC9C}|N_4\\N_4.csproj|C:\\Programacion NET\\TJ N2\\n_4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6A0995F-AE30-4127-9681-E375BABDCC9C}|N_4\\N_4.csproj|solutionrelative:n_4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5799CD0-9697-4754-8A3C-EABEBE1A3522}|N_3\\N_3.csproj|C:\\Programacion NET\\TJ N2\\n_3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5799CD0-9697-4754-8A3C-EABEBE1A3522}|N_3\\N_3.csproj|solutionrelative:n_3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{039E0D4A-3B90-4FCD-8D51-1FF34322DBBC}|N_2\\N_2.csproj|C:\\Programacion NET\\TJ N2\\n_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{039E0D4A-3B90-4FCD-8D51-1FF34322DBBC}|N_2\\N_2.csproj|solutionrelative:n_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC0959EE-D000-472F-B504-49F7F47BBF01}|N_1.2\\N_1.2.csproj|C:\\Programacion NET\\TJ N2\\n_1.2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC0959EE-D000-472F-B504-49F7F47BBF01}|N_1.2\\N_1.2.csproj|solutionrelative:n_1.2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Programacion NET\\TJ N2\\N_5\\Program.cs",
+              "RelativeDocumentMoniker": "N_5\\Program.cs",
+              "ToolTip": "C:\\Programacion NET\\TJ N2\\N_5\\Program.cs",
+              "RelativeToolTip": "N_5\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAADIAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T00:33:05.24Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Programacion NET\\TJ N2\\N_4\\Program.cs",
+              "RelativeDocumentMoniker": "N_4\\Program.cs",
+              "ToolTip": "C:\\Programacion NET\\TJ N2\\N_4\\Program.cs",
+              "RelativeToolTip": "N_4\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABsAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T23:58:42.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Programacion NET\\TJ N2\\N_3\\Program.cs",
+              "RelativeDocumentMoniker": "N_3\\Program.cs",
+              "ToolTip": "C:\\Programacion NET\\TJ N2\\N_3\\Program.cs",
+              "RelativeToolTip": "N_3\\Program.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAswE8AAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T23:52:03.627Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Programacion NET\\TJ N2\\N_2\\Program.cs",
+              "RelativeDocumentMoniker": "N_2\\Program.cs",
+              "ToolTip": "C:\\Programacion NET\\TJ N2\\N_2\\Program.cs",
+              "RelativeToolTip": "N_2\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABYAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T23:30:15.032Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Programacion NET\\TJ N2\\N_1.2\\Program.cs",
+              "RelativeDocumentMoniker": "N_1.2\\Program.cs",
+              "ToolTip": "C:\\Programacion NET\\TJ N2\\N_1.2\\Program.cs",
+              "RelativeToolTip": "N_1.2\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T23:38:27.369Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Programacion NET\\TJ N2\\N_1\\Program.cs",
+              "RelativeDocumentMoniker": "N_1\\Program.cs",
+              "ToolTip": "C:\\Programacion NET\\TJ N2\\N_1\\Program.cs",
+              "RelativeToolTip": "N_1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T23:28:55.363Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

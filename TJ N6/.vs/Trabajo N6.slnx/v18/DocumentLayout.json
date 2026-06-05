@@ -1,0 +1,126 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Programacion NET\\TJ N6\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{82EAB969-AE82-4EB6-973C-3BCB8282F7E4}|N_2\\N_2.csproj|C:\\Programacion NET\\TJ N6\\n_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82EAB969-AE82-4EB6-973C-3BCB8282F7E4}|N_2\\N_2.csproj|solutionrelative:n_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{514C3C95-4F82-427B-848D-592111700DED}|N_6\\N_6.csproj|c:\\programacion net\\tj n6\\n_6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{514C3C95-4F82-427B-848D-592111700DED}|N_6\\N_6.csproj|solutionrelative:n_6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E8E4A95-B097-4028-B8AD-1CB8E9F7662E}|N_5\\N_5.csproj|C:\\Programacion NET\\TJ N6\\n_5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E8E4A95-B097-4028-B8AD-1CB8E9F7662E}|N_5\\N_5.csproj|solutionrelative:n_5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1510913A-E9A8-4666-B1D3-1A9AEBAF6F5A}|N_4\\N_4.csproj|C:\\Programacion NET\\TJ N6\\n_4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1510913A-E9A8-4666-B1D3-1A9AEBAF6F5A}|N_4\\N_4.csproj|solutionrelative:n_4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEF6D023-3163-462F-BCC7-7ED837F512D1}|N_3\\N_3.csproj|C:\\Programacion NET\\TJ N6\\n_3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEF6D023-3163-462F-BCC7-7ED837F512D1}|N_3\\N_3.csproj|solutionrelative:n_3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00A93113-B68F-4FFE-AE3E-5781B6C08B09}|N_1\\N_1.csproj|C:\\Programacion NET\\TJ N6\\n_1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00A93113-B68F-4FFE-AE3E-5781B6C08B09}|N_1\\N_1.csproj|solutionrelative:n_1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Programacion NET\\TJ N6\\N_6\\Program.cs",
+              "RelativeDocumentMoniker": "N_6\\Program.cs",
+              "ToolTip": "C:\\Programacion NET\\TJ N6\\N_6\\Program.cs",
+              "RelativeToolTip": "N_6\\Program.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAqwBkAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T05:37:09.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Programacion NET\\TJ N6\\N_5\\Program.cs",
+              "RelativeDocumentMoniker": "N_5\\Program.cs",
+              "ToolTip": "C:\\Programacion NET\\TJ N6\\N_5\\Program.cs",
+              "RelativeToolTip": "N_5\\Program.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAqwCkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T05:36:58.445Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Programacion NET\\TJ N6\\N_4\\Program.cs",
+              "RelativeDocumentMoniker": "N_4\\Program.cs",
+              "ToolTip": "C:\\Programacion NET\\TJ N6\\N_4\\Program.cs",
+              "RelativeToolTip": "N_4\\Program.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAmwCIAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T05:36:47.915Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Programacion NET\\TJ N6\\N_3\\Program.cs",
+              "RelativeDocumentMoniker": "N_3\\Program.cs",
+              "ToolTip": "C:\\Programacion NET\\TJ N6\\N_3\\Program.cs",
+              "RelativeToolTip": "N_3\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAcwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T05:36:37.828Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Programacion NET\\TJ N6\\N_2\\Program.cs",
+              "RelativeDocumentMoniker": "N_2\\Program.cs",
+              "ToolTip": "C:\\Programacion NET\\TJ N6\\N_2\\Program.cs",
+              "RelativeToolTip": "N_2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T05:36:22.76Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Programacion NET\\TJ N6\\N_1\\Program.cs",
+              "RelativeDocumentMoniker": "N_1\\Program.cs",
+              "ToolTip": "C:\\Programacion NET\\TJ N6\\N_1\\Program.cs",
+              "RelativeToolTip": "N_1\\Program.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwBYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T05:30:28.809Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+C:\1 Programacion\Trabajo N6\N_6\bin\Debug\N_6.exe.config
+C:\1 Programacion\Trabajo N6\N_6\bin\Debug\N_6.exe
+C:\1 Programacion\Trabajo N6\N_6\bin\Debug\N_6.pdb
+C:\1 Programacion\Trabajo N6\N_6\obj\Debug\N_6.csproj.AssemblyReference.cache
+C:\1 Programacion\Trabajo N6\N_6\obj\Debug\N_6.csproj.CoreCompileInputs.cache
+C:\1 Programacion\Trabajo N6\N_6\obj\Debug\N_6.exe
+C:\1 Programacion\Trabajo N6\N_6\obj\Debug\N_6.pdb
